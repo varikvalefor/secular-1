@@ -63,7 +63,6 @@ open import Data.Empty
 open import Data.Product
   using (
     _×_;
-    _,_;
     Σ
   )
 open import Relation.Nullary
