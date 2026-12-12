@@ -68,6 +68,8 @@ lijda-zukte : ∀ {a l}
 lijda-zukte = {!!}
 \end{code}
 
+\section{le ctaipe / The Proof}
+
 \begin{code}
 lijda-na-secular : ∀ {a l}
                  → (sz : Ka'e-SeZukte a)
