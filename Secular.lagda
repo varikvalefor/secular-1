@@ -14,7 +14,9 @@ open import Relation.Nullary
   using (
     ¬_
   )
+\end{code}
 
+\begin{code}
 Prenu : Set
 Prenu = {!!}
 
