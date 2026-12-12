@@ -1,0 +1,61 @@
+\begin{code}
+open import Level
+  using (
+    Level;
+    Setω;
+    _⊔_;
+    suc
+  )
+open import Data.Empty
+  using (
+    ⊥
+  )
+open import Relation.Nullary
+  using (
+    ¬_
+  )
+
+Prenu : Set
+Prenu = {!!}
+
+Seljda : ∀ {a} → Prenu → Set a → Set (suc a)
+Seljda = {!!}
+
+Ka'e-SeZukte : ∀ a → Set (suc a)
+Ka'e-SeZukte = {!!}
+
+Zukte : ∀ {a} → Prenu → Ka'e-SeZukte a → Set (suc a)
+Zukte = {!!}
+
+Srana : ∀ {a b} → {A : Set a} → {B : Set b}
+      → (x : A)
+      → (z : B)
+      → Set (a ⊔ b)
+Srana = {!!}
+
+Secular : ∀ {a} → {A : Set a} → A → Setω
+Secular z = (p : Prenu)
+          → (l : Level)
+          → (L : Set l)
+          → Seljda p L
+          → ¬ Srana z L
+
+lijda-zukte : ∀ {a l}
+            → (p : Prenu)
+            → (L : Set l)
+            → Seljda p L
+            → (sz : Ka'e-SeZukte a)
+            → Zukte p sz
+            → Srana sz L
+lijda-zukte = {!!}
+
+lijda-na-secular : ∀ {a l}
+                 → (sz : Ka'e-SeZukte a)
+                 → (p : Prenu)
+                 → (L : Set l)
+                 → Seljda p L
+                 → Zukte p sz
+                 → Secular sz
+                 → ⊥
+lijda-na-secular {l = l} sz p L sj z s = s p l L sj (lijda-zukte p L sj sz z)
+\end{code}
