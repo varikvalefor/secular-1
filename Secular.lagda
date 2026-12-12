@@ -25,7 +25,7 @@
 
 \newcommand\sds{\spacefactor\sfcode`.\ \space}
 
-\title{le cipra velcki be le ctaipe be fi zo'e pe la .varik. bei fe le su'u lo no prenu je seljda cu zukte lo me'oi .secular.\ / The Proof (under the Context of VARIK) of that (No Prenu which is Religious Enacts a Thing which is Secular)}
+\title{le cipra velcki be le ctaipe be fi zo'e pe la .varik.\ bei fe le su'u lo no prenu je seljda cu zukte lo me'oi .secular.\ / The Proof (under the Context of VARIK) of that (No Prenu which is Religious Enacts a Thing which is Secular)}
 \author{la .varik.\ .VALefor.}
 \begin{document}
 
