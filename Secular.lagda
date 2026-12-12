@@ -168,10 +168,7 @@ ni'o ga jo ctaipe la'e zoi zoi.\ \F{Srana} \B x \B z\ .zoi.\ gi la'e zo'oi .\B x
 A term of \F{Srana} \B x \B z exists iff \B x is relevant to \B z.  VARIK is not certain about whether ``decreasing'' (in being vague) the description is appropriate.
 
 \begin{code}
-Srana : ∀ {a b} → {A : Set a} → {B : Set b}
-      → A
-      → B
-      → Set (a ⊔ b)
+Srana : ∀ {a b} → {A : Set a} → {B : Set b} → A → B → Set (a ⊔ b)
 Srana = {!!}
 \end{code}
 
