@@ -111,13 +111,6 @@ ni'o la .varik.\ cu jinvi le du'u banzuka fa le velcki be le se ctaipe fi lo nu 
 VARIK opines that the definitions of the types are sufficient for understanding about the functions.
 
 \begin{code}
-Fasnu× : ∀ {a b} → {A : Set a} → {B : Set b}
-       → {f : Fasnu}
-       → FasnuI f A
-       → FasnuI f B
-       → FasnuI f $ A × B
-Fasnu× = {!!}
-
 Fasnu-¬ : ∀ {a} → {A : Set a}
         → {f : Fasnu}
         → FasnuI f A
