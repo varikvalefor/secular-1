@@ -51,7 +51,9 @@ Secular z = (p : Prenu)
           → (L : Set l)
           → Seljda p L
           → ¬ Srana z L
+\end{code}
 
+\begin{code}
 lijda-zukte : ∀ {a l}
             → (p : Prenu)
             → (L : Set l)
