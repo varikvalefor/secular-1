@@ -169,7 +169,7 @@ A term of \F{Srana} \B x \B z exists iff \B x is relevant to \B z.  VARIK is not
 
 \begin{code}
 Srana : ∀ {a b} → {A : Set a} → {B : Set b}
-      → (x : A)
+      → (_ : A)
       → (z : B)
       → Set (a ⊔ b)
 Srana = {!!}
