@@ -29,7 +29,9 @@ Seljda = {!!}
 \begin{code}
 Ka'e-SeZukte : ∀ a → Set (suc a)
 Ka'e-SeZukte = {!!}
+\end{code}
 
+\begin{code}
 Zukte : ∀ {a} → Prenu → Ka'e-SeZukte a → Set (suc a)
 Zukte = {!!}
 
