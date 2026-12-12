@@ -32,7 +32,7 @@
 
 \begin{abstract}
 	\paragraph{la .lojban.}
-	ni'o la .varik.\ cu ciksi bau la .lojban.\ joi la'oi .Agda.\ fe le ctaipe be fi zo'e pe vo'a bei fe le su'u ro da poi ke'a prenu je cu se lijda lo su'o co'e zo'u me'oi .secular.\ fa lo no se zukte be da  .i la .varik.\ na co'e ja djica lo nu lo prenu jenai ke du be vo'a cu panra vo'a fi tu'a le sidbo ja smuni
+	ni'o la .varik.\ cu ciksi bau la .lojban.\ joi la'oi .Agda.\ fe le ctaipe be fi zo'e pe vo'a bei fe le su'u ro da poi ke'a prenu je cu se lijda lo su'o co'e zo'u me'oi .secular.\ fa lo no se zukte be da\sds  .i la .varik.\ na co'e ja djica lo nu lo prenu jenai ke du be vo'a cu panra vo'a fi tu'a le sidbo ja smuni
 
 	\paragraph{English}
 	VARIK defines (with English and Agda) the proof (under the context of VARIK) of that (for all prenu (which are religious) $p$, no thing which is enacted by $p$ is secular).  VARIK does not desire/whatever that some prenu which is not VARIK resembles (with regard to the ideas or the meanings) VARIK.
