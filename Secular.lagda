@@ -24,7 +24,9 @@ Prenu = {!!}
 \begin{code}
 Seljda : ∀ {a} → Prenu → Set a → Set (suc a)
 Seljda = {!!}
+\end{code}
 
+\begin{code}
 Ka'e-SeZukte : ∀ a → Set (suc a)
 Ka'e-SeZukte = {!!}
 
