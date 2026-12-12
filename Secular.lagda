@@ -91,18 +91,6 @@ FasnuI : ∀ {a} → Fasnu → Set a → Set
 FasnuI = {!!}
 \end{code}
 
-\subsection{le lidne se ctaipe / The Types regarding Preceding}
-\paragraph{la .lojban.}
-ni'o ga jo ctaipe la'e zoi zoi.\ \F{Lidne} \B x \B z .zoi.\ gi la'e zo'oi .\B x.\ lidne la'e zo'oi .\B z.
-
-\paragraph{English}
-A term of \F{Lidne} \B x \B z exists iff \B x precedes \B z.
-
-\begin{code}
-Lidne : Fasnu → Fasnu → Set
-Lidne = {!!}
-\end{code}
-
 \subsection{le jai filri'a be zo'e je tu'a lo fancu / Things which Facilitate that (Functions are Used) and Whatnot}
 \paragraph{la .lojban.}
 ni'o la .varik.\ cu jinvi le du'u banzuka fa le velcki be le se ctaipe fi lo nu jimpe fi le fancu
