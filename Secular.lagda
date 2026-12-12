@@ -93,6 +93,11 @@ Secular z = (p : Prenu)
 \end{code}
 
 \section{le co'e ja se krici be la .varik.\ / The Stuff which is Believed/Whatever by VARIK}
+\paragraph{la .lojban.}
+ni'o sa'u la'o zoi.\ \F{lijda-zukte}\ .zoi.\ ctaipe le su'u ro da poi ke'a prenu je cu se lijda lo su'o co'e zo'u lo ro se zukte be da cu srana lo lijda be da
+
+\paragraph{English}
+SIMPLIFICATION.\@  \F{lijda-zukte} is a proof of that (for all prenu (which are religious) $p$, all things which are enacted by $p$ are relevant to the religion of $p$).
 
 \begin{code}
 lijda-zukte : ∀ {a l}
