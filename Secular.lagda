@@ -1,3 +1,45 @@
+\documentclass{article}
+
+\usepackage{ar}
+\usepackage[bw]{agda}
+\usepackage{ifsym}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{parskip}
+\usepackage{mathabx}
+\usepackage{unicode-math}
+\usepackage{newunicodechar}
+
+\newunicodechar{∀}{\ensuremath{\mathnormal\forall}}
+\newunicodechar{⊔}{\ensuremath{\mathnormal\sqcup}}
+\newunicodechar{λ}{\ensuremath{\mathnormal\lambda}}
+\newunicodechar{ω}{\ensuremath{\mathnormal\omega}}
+\newunicodechar{₁}{\ensuremath{\mathnormal{{}_1}}}
+
+\newcommand\Sym\AgdaSymbol
+\newcommand\D\AgdaDatatype
+\newcommand\F\AgdaFunction
+\newcommand\B\AgdaBound
+\newcommand\OpF[1]{\AgdaOperator{\F{#1}}}
+
+\newcommand\sds{\spacefactor\sfcode`.\ \space}
+
+\title{le cipra velcki be le ctaipe be fi zo'e pe la .varik. bei fe le su'u lo no prenu je seljda cu zukte lo me'oi .secular.\ / The Proof (under the Context of VARIK) of that (No Prenu which is Religious Enacts a Thing which is Secular)}
+\author{la .varik.\ .VALefor.}
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+	\paragraph{la .lojban.}
+	ni'o la .varik.\ cu ciksi bau la .lojban.\ joi la'oi .Agda.\ fe le ctaipe be fi zo'e pe vo'a bei fe le su'u ro da poi ke'a prenu je cu se lijda lo su'o co'e zo'u me'oi .secular.\ fa lo no se zukte be da  .i la .varik.\ na co'e ja djica lo nu lo prenu jenai ke du be vo'a cu panra vo'a fi tu'a le sidbo ja smuni
+
+	\paragraph{English}
+	VARIK defines (with English and Agda) the proof (under the context of VARIK) of that (for all prenu (which are religious) $p$, no thing which is enacted by $p$ is secular).  VARIK does not desire/whatever that some prenu which is not VARIK resembles (with regard to the ideas or the meanings) VARIK.
+\end{abstract}
+
+\section{le vrici / The Miscellaneous}
+
 \begin{code}
 open import Level
   using (
@@ -131,3 +173,4 @@ lijda-na-secular sz p L sj z s = s p _ L sj sr
   where
   sr = lijda-zukte p L sj sz z
 \end{code}
+\end{document}
