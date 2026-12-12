@@ -32,6 +32,7 @@ Prenu : Set
 Prenu = {!!}
 \end{code}
 
+\subsection{le ctaipe co su'u lijda / The Type regarding Religiosity}
 \paragraph{la .lojban.}
 ni'o go ja ctaipe la'e zoi zoi.\ \F{Seljda}\ \B z \B p\ .zoi.\ gi la'e zo'oi .\B z.\ seljda lo prenu je ke se sinxa be la'e zo'oi .\B p.
 
