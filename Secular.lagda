@@ -95,7 +95,7 @@ Secular z = (p : Prenu)
           → ¬ Srana z L
 \end{code}
 
-\section{le se krici be la .varik.\ / The Stuff which is Believed by VARIK}
+\section{le co'e ja se krici be la .varik.\ / The Stuff which is Believed/Whatever by VARIK}
 
 \begin{code}
 lijda-zukte : ∀ {a l}
