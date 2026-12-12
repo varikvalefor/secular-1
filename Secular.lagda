@@ -187,7 +187,7 @@ Secular : ∀ {a} → {A : Set a} → A → Setω
 Secular z = (p : Prenu)
           → (l : Level)
           → (L : Set l)
-          → Σ Fasnu $ flip FasnuI $ Seljda p L
+          → Σ _ $ flip FasnuI $ Seljda p L
           → ¬ Srana z L
 \end{code}
 
