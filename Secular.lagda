@@ -71,8 +71,7 @@ lijda-na-secular : ∀ {a l}
                  → (L : Set l)
                  → Seljda p L
                  → Zukte p sz
-                 → Secular sz
-                 → ⊥
+                 → (Secular sz → ⊥)
 lijda-na-secular sz p L sj z s = s p _ L sj sr
   where
   sr = lijda-zukte p L sj sz z
