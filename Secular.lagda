@@ -116,13 +116,6 @@ Fasnu-¬ : ∀ {a} → {A : Set a}
         → FasnuI f A
         → ¬ FasnuI f (¬ A)
 Fasnu-¬ = {!!}
-
-Fasnu-Imp : ∀ {a b} → {A : Set a} → {B : Set b}
-          → {f : Fasnu}
-          → (A → B)
-          → FasnuI f A
-          → FasnuI f B
-Fasnu-Imp = {!!}
 \end{code}
 
 \section{le jicmu je se ctaipe / The Types which are Basic}
