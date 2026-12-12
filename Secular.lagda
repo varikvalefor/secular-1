@@ -78,6 +78,8 @@ ni'o la'oi .\F{Fasnu}.\ se ctaipe lo sinxa be lo co'e fasnu\sds  .i tolsnuti fa 
 
 ``A term of \F{FasnuI} \B f \B x exists iff \B f is an event of that a term of \B x exists'' is a metaphor.
 
+\subsubsection{le velcki / The Definitions}
+
 \begin{code}
 Fasnu : Set
 Fasnu = {!!}
