@@ -53,7 +53,6 @@ open import Level
   )
 open import Function
   using (
-    flip;
     _$_
   )
 open import Data.Empty
