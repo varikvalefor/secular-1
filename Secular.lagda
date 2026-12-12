@@ -19,7 +19,9 @@ open import Relation.Nullary
 \begin{code}
 Prenu : Set
 Prenu = {!!}
+\end{code}
 
+\begin{code}
 Seljda : ∀ {a} → Prenu → Set a → Set (suc a)
 Seljda = {!!}
 
