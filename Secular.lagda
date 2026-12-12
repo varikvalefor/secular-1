@@ -60,9 +60,6 @@ open import Data.Empty
   using (
     ⊥
   )
-open import Data.Product
-  using (
-  )
 open import Relation.Nullary
   using (
     ¬_
