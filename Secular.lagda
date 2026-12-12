@@ -42,7 +42,9 @@ Srana : ∀ {a b} → {A : Set a} → {B : Set b}
       → (z : B)
       → Set (a ⊔ b)
 Srana = {!!}
+\end{code}
 
+\begin{code}
 Secular : ∀ {a} → {A : Set a} → A → Setω
 Secular z = (p : Prenu)
           → (l : Level)
