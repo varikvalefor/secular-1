@@ -34,7 +34,9 @@ Ka'e-SeZukte = {!!}
 \begin{code}
 Zukte : ∀ {a} → Prenu → Ka'e-SeZukte a → Set (suc a)
 Zukte = {!!}
+\end{code}
 
+\begin{code}
 Srana : ∀ {a b} → {A : Set a} → {B : Set b}
       → (x : A)
       → (z : B)
