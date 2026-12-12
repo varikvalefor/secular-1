@@ -62,7 +62,9 @@ lijda-zukte : ∀ {a l}
             → Zukte p sz
             → Srana sz L
 lijda-zukte = {!!}
+\end{code}
 
+\begin{code}
 lijda-na-secular : ∀ {a l}
                  → (sz : Ka'e-SeZukte a)
                  → (p : Prenu)
