@@ -61,11 +61,6 @@ Zukte : ∀ {a} → Prenu → Ka'e-SeZukte a → Set (suc a)
 Zukte = {!!}
 \end{code}
 
-\begin{code}
-Zukte : ∀ {a} → Prenu → Ka'e-SeZukte a → Set (suc a)
-Zukte = {!!}
-\end{code}
-
 \subsection{le se ctaipe co su'u srana / The Type regarding Relevance}
 \paragraph{la .lojban.}
 ni'o ga jo ctaipe la'e zoi zoi.\ \F{Srana} \B x \B z\ .zoi.\ gi la'e zo'oi .\B x.\ srana la'e zo'oi .\B z.\sds  .i la .varik.\ na birti lo du'u xu kau mapti fa lo nu jdika le velski le ka ce'u mapti vrici
