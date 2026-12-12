@@ -16,6 +16,8 @@ open import Relation.Nullary
   )
 \end{code}
 
+\section{le jicmu je se ctaipe / The Types which are Basic}
+
 \begin{code}
 Prenu : Set
 Prenu = {!!}
