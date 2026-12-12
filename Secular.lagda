@@ -53,6 +53,7 @@ open import Level
   )
 open import Function
   using (
+    flip;
     _$_
   )
 open import Data.Empty
@@ -186,7 +187,7 @@ Secular : ∀ {a} → {A : Set a} → A → Setω
 Secular z = (p : Prenu)
           → (l : Level)
           → (L : Set l)
-          → Σ Fasnu (λ f → FasnuI f $ Seljda p L)
+          → Σ Fasnu (flip FasnuI $ Seljda p L)
           → ¬ Srana z L
 \end{code}
 
