@@ -50,14 +50,86 @@ open import Level
     _⊔_;
     suc
   )
+open import Function
+  using (
+    _$_
+  )
 open import Data.Empty
   using (
     ⊥
+  )
+open import Data.Product
+  using (
+    _×_;
+    _,_;
+    Σ
   )
 open import Relation.Nullary
   using (
     ¬_
   )
+\end{code}
+
+\section{le temci co'e / Time Stuff}
+
+\subsection{le fasnu se ctaipe / The Event Type}
+\subsubsection{la .lojban.}
+ni'o la'oi .\F{Fasnu}.\ se ctaipe lo sinxa be lo co'e fasnu\sds  .i tolsnuti fa le su'u smuvrici\sds  .i la .varik.\ cu jinvi le du'u la'oi .\F{Fasnu}.\ na jai steci le ro'onje munje
+
+.i pe'a cai ji'a ga jo ctaipe la'e zoi zoi.\ \F{FasnuI} \B f \B x .zoi.\ gi la'e zo'oi .\B f.\ nu ctaipe la'e zo'oi .\B x.
+
+\subsubsection{English}
+\F{Fasnu} is the type of representations of events or whatever.  Being vague is intentional.  VARIK opines that \F{Fasnu} is not specific/restricted to the physical universe.
+
+``A term of \F{FasnuI} \B f \B x exists iff \B f is an event of that a term of \B x exists'' is a metaphor.
+
+\begin{code}
+Fasnu : Set
+Fasnu = {!!}
+
+FasnuI : ∀ {a} → Fasnu → Set a → Set
+FasnuI = {!!}
+\end{code}
+
+\subsection{le lidne se ctaipe / The Types regarding Preceding}
+\paragraph{la .lojban.}
+ni'o ga jo ctaipe la'e zoi zoi.\ \F{Lidne} \B x \B z .zoi.\ gi la'e zo'oi .\B x.\ lidne la'e zo'oi .\B z.
+
+\paragraph{English}
+A term of \F{Lidne} \B x \B z exists iff \B x precedes \B z.
+
+\begin{code}
+Lidne : Fasnu → Fasnu → Set
+Lidne = {!!}
+\end{code}
+
+\subsection{le jai filri'a be zo'e je tu'a lo fancu / Things which Facilitate that (Functions are Used) and Whatnot}
+\paragraph{la .lojban.}
+ni'o la .varik.\ cu jinvi le du'u banzuka fa le velcki be le se ctaipe fi lo nu jimpe fi le fancu
+
+\paragraph{English}
+VARIK opines that the definitions of the types are sufficient for understanding about the functions.
+
+\begin{code}
+Fasnu× : ∀ {a b} → {A : Set a} → {B : Set b}
+       → {f : Fasnu}
+       → FasnuI f A
+       → FasnuI f B
+       → FasnuI f $ A × B
+Fasnu× = {!!}
+
+Fasnu-¬ : ∀ {a} → {A : Set a}
+        → {f : Fasnu}
+        → FasnuI f A
+        → ¬ FasnuI f (¬ A)
+Fasnu-¬ = {!!}
+
+Fasnu-Imp : ∀ {a b} → {A : Set a} → {B : Set b}
+          → {f : Fasnu}
+          → (A → B)
+          → FasnuI f A
+          → FasnuI f B
+Fasnu-Imp = {!!}
 \end{code}
 
 \section{le jicmu je se ctaipe / The Types which are Basic}
@@ -139,7 +211,7 @@ Secular : ∀ {a} → {A : Set a} → A → Setω
 Secular z = (p : Prenu)
           → (l : Level)
           → (L : Set l)
-          → Seljda p L
+          → Σ Fasnu (λ f → FasnuI f $ Seljda p L)
           → ¬ Srana z L
 \end{code}
 
@@ -152,11 +224,12 @@ SIMPLIFICATION.\@  \F{lijda-zukte} is a proof of that (for all prenu (which are 
 
 \begin{code}
 lijda-zukte : ∀ {a l}
+            → (f : Fasnu)
             → (p : Prenu)
             → (L : Set l)
-            → Seljda p L
+            → FasnuI f $ Seljda p L
             → (sz : Ka'e-SeZukte a)
-            → Zukte p sz
+            → FasnuI f $ Zukte p sz
             → Srana sz L
 lijda-zukte = {!!}
 \end{code}
@@ -165,14 +238,15 @@ lijda-zukte = {!!}
 
 \begin{code}
 lijda-na-secular : ∀ {a l}
+                 → (f : Fasnu)
                  → (sz : Ka'e-SeZukte a)
                  → (p : Prenu)
                  → (L : Set l)
-                 → Seljda p L
-                 → Zukte p sz
+                 → FasnuI f $ Seljda p L
+                 → FasnuI f $ Zukte p sz
                  → (Secular sz → ⊥)
-lijda-na-secular sz p L sj z s = s p _ L sj sr
+lijda-na-secular f sz p L fsj fz s = s p _ L (f , fsj) lz
   where
-  sr = lijda-zukte p L sj sz z
+  lz = lijda-zukte f p L fsj sz fz
 \end{code}
 \end{document}
