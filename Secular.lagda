@@ -73,7 +73,7 @@ lijda-na-secular : ∀ {a l}
                  → Zukte p sz
                  → Secular sz
                  → ⊥
-lijda-na-secular {l = l} sz p L sj z s = s p l L sj sr
+lijda-na-secular {l = l} sz p L sj z s = s p _ L sj sr
   where
   sr = lijda-zukte p L sj sz z
 \end{code}
