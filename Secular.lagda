@@ -71,6 +71,13 @@ Zukte : ∀ {a} → Prenu → Ka'e-SeZukte a → Set (suc a)
 Zukte = {!!}
 \end{code}
 
+\subsection{le se ctaipe co su'u srana / The Type regarding Relevance}
+\paragraph{la .lojban.}
+ni'o ga jo ctaipe la'e zoi zoi.\ \F{Srana} \B x \B z\ .zoi.\ gi la'e zo'oi .\B x.\ srana la'e zo'oi .\B z.\sds  .i la .varik.\ na birti lo du'u xu kau mapti fa lo nu jdika le velski le ka ce'u mapti vrici
+
+\paragraph{English}
+A term of \F{Srana} \B x \B z exists iff \B x is relevant to \B z.  VARIK is not certain about whether ``decreasing'' (in being vague) the description is appropriate.
+
 \begin{code}
 Srana : ∀ {a b} → {A : Set a} → {B : Set b}
       → (x : A)
