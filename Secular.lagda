@@ -76,6 +76,13 @@ Srana : ∀ {a b} → {A : Set a} → {B : Set b}
 Srana = {!!}
 \end{code}
 
+\subsection{le se ctaipe co su'u me'oi .secular.\ / The Type regarding Being Secular}
+\paragraph{la .lojban.}
+ni'o ga jo ctaipe la'e zoi zoi.\ \F{Secular} \B x\ .zoi.\ gi la'e zo'oi .\B x.\ srana lo no lijda
+
+\paragraph{English}
+A term of \F{Srana} \B x \B z exists iff \B x pertains to no religion.
+
 \begin{code}
 Secular : ∀ {a} → {A : Set a} → A → Setω
 Secular z = (p : Prenu)
