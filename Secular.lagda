@@ -88,21 +88,6 @@ FasnuI : ∀ {a} → Fasnu → Set a → Set
 FasnuI = {!!}
 \end{code}
 
-\subsection{le jai filri'a be zo'e je tu'a lo fancu / Things which Facilitate that (Functions are Used) and Whatnot}
-\paragraph{la .lojban.}
-ni'o la .varik.\ cu jinvi le du'u banzuka fa le velcki be le se ctaipe fi lo nu jimpe fi le fancu
-
-\paragraph{English}
-VARIK opines that the definitions of the types are sufficient for understanding about the functions.
-
-\begin{code}
-Fasnu-¬ : ∀ {a} → {A : Set a}
-        → {f : Fasnu}
-        → FasnuI f A
-        → ¬ FasnuI f (¬ A)
-Fasnu-¬ = {!!}
-\end{code}
-
 \section{le jicmu je se ctaipe / The Types which are Basic}
 
 \subsection{le prenu se ctaipe / The Prenu Type}
