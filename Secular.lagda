@@ -43,6 +43,7 @@
 
 \begin{code}
 {-# OPTIONS --safe #-}
+{-# OPTIONS --cubical-compatible #-}
 
 open import Level
   using (
