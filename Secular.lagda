@@ -200,8 +200,8 @@ lijda-na-secular : ∀ {a l}
                  → FasnuI f $ Seljda p L
                  → FasnuI f $ Zukte p sz
                  → (Secular sz → ⊥)
-lijda-na-secular f sz p L fsj fz s = s p _ L f fsj lz
+lijda-na-secular f sz p L fsj fz s = s p _ L f fsj srn
   where
-  lz = lijda-zukte f p L fsj sz fz
+  srn = lijda-zukte f p L fsj sz fz
 \end{code}
 \end{document}
