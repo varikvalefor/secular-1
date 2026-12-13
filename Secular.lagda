@@ -154,10 +154,10 @@ Srana = {!!}
 
 \subsection{le se ctaipe co su'u me'oi .secular.\ / The Type regarding Being Secular}
 \paragraph{la .lojban.}
-ni'o ga jo ctaipe la'e zoi zoi.\ \F{Secular} \B x\ .zoi.\ gi la'e zo'oi .\B x.\ srana lo no lijda
+ni'o ga jo ctaipe la'e zoi zoi.\ \F{Secular} \B x\ .zoi.\ gi la'e zo'oi .\B x.\ srana lo no lijda\sds  .i ku'i la .varik.\ na prane le ka ce'u birti tu'a la'oi .\F{Secular}.
 
 \paragraph{English}
-A term of \F{Srana} \B x \B z exists iff \B x pertains to no religion.
+A term of \F{Srana} \B x \B z exists iff \B x pertains to no religion.  But VARIK is not perfectly certain about \F{Secular}.
 
 \begin{code}
 Secular : ∀ {a} → {A : Set a} → A → Setω
