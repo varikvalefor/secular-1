@@ -1,6 +1,7 @@
 \documentclass{article}
 
 \usepackage{ar}
+\usepackage{xurl}
 \usepackage[bw]{agda}
 \usepackage{ifsym}
 \usepackage{amsmath}
@@ -155,10 +156,10 @@ Srana = {!!}
 
 \subsection{le se ctaipe co su'u me'oi .secular.\ / The Type regarding Being Secular}
 \paragraph{la .lojban.}
-ni'o ga jo ctaipe la'e zoi zoi.\ \F{Secular} \B x\ .zoi.\ gi la'e zo'oi .\B x.\ srana lo no lijda\sds  .i ku'i la .varik.\ na prane le ka ce'u birti tu'a la'oi .\F{Secular}.
+ni'o ga jo ctaipe la'e zoi zoi.\ \F{Secular} \B x\ .zoi.\ gi la'e zo'oi .\B x.\ srana lo no lijda\sds  .i ku'i la .varik.\ na prane le ka ce'u birti tu'a la'oi .\F{Secular}.\sds  .i ku'i la .varik.\ cu jinvi le du'u la'oi .\F{Secular}.\ mapti le pa xi re moi be le'i velcki pe la'o .urli.\ \url{https://www.merriam-webster.com/dictionary/secular}\ .urli.
 
 \paragraph{English}
-A term of \F{Srana} \B x \B z exists iff \B x pertains to no religion.  But VARIK is not perfectly certain about \F{Secular}.
+A term of \F{Srana} \B x \B z exists iff \B x pertains to no religion.  But VARIK is not perfectly certain about \F{Secular}.  But VARIK opines that the definition is appropriate for definition 1b of \url{https://www.merriam-webster.com/dictionary/secular}.
 
 \begin{code}
 Secular : ∀ {a} → {A : Set a} → A → Setω
