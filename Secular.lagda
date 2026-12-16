@@ -114,7 +114,7 @@ ni'o go ja ctaipe la'e zoi zoi.\ \F{Seljda}\ \B z \B p\ .zoi.\ gi la'e zo'oi .\B
 A term of \F{Seljda} \B z \B p exists iff \B z is the religion of \B p.
 
 \begin{code}
-Seljda : ∀ {a} → Prenu → Set a → Set (suc a)
+Seljda : ∀ {a} → Prenu → {A : Set a} → A → Set (suc a)
 Seljda = {!!}
 \end{code}
 
