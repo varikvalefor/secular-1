@@ -166,9 +166,10 @@ Secular : ∀ {a} → {A : Set a} → A → Setω
 Secular z = (p : Prenu)
           → (l : Level)
           → (L : Set l)
+          → (lj : L)
           → (f : Fasnu)
-          → FasnuI f $ Seljda p L
-          → ¬ Srana z L
+          → FasnuI f $ Seljda p lj
+          → ¬ Srana z lj
 \end{code}
 
 \section{le co'e ja se krici be la .varik.\ / The Stuff which is Believed/Whatever by VARIK}
@@ -183,10 +184,11 @@ lijda-zukte : ∀ {a l}
             → (f : Fasnu)
             → (p : Prenu)
             → (L : Set l)
-            → FasnuI f $ Seljda p L
+            → (lj : L)
+            → FasnuI f $ Seljda p lj
             → (sz : Ka'e-SeZukte a)
             → FasnuI f $ Zukte p sz
-            → Srana sz L
+            → Srana sz lj
 lijda-zukte = {!!}
 \end{code}
 
@@ -198,11 +200,12 @@ lijda-na-secular : ∀ {a l}
                  → (sz : Ka'e-SeZukte a)
                  → (p : Prenu)
                  → (L : Set l)
-                 → FasnuI f $ Seljda p L
+                 → (lj : L)
+                 → FasnuI f $ Seljda p lj
                  → FasnuI f $ Zukte p sz
                  → (Secular sz → ⊥)
-lijda-na-secular f sz p L fsj fz s = s p _ L f fsj srn
+lijda-na-secular f sz p L lj fsj fz s = s p _ L lj f fsj srn
   where
-  srn = lijda-zukte f p L fsj sz fz
+  srn = lijda-zukte f p L lj fsj sz fz
 \end{code}
 \end{document}
