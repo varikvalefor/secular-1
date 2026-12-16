@@ -108,10 +108,10 @@ Prenu = {!!}
 
 \subsection{le ctaipe co su'u lijda / The Type regarding Religiosity}
 \paragraph{la .lojban.}
-ni'o go ja ctaipe la'e zoi zoi.\ \F{Seljda}\ \B z \B p\ .zoi.\ gi la'e zo'oi .\B z.\ seljda lo prenu je ke se sinxa be la'e zo'oi .\B p.
+ni'o go ja ctaipe la'e zoi zoi.\ \F{Seljda}\ \B p \B z\ .zoi.\ gi la'e zo'oi .\B z.\ seljda lo prenu je ke se sinxa be la'e zo'oi .\B p.
 
 \paragraph{English}
-A term of \F{Seljda} \B z \B p exists iff \B z is the religion of \B p.
+A term of \F{Seljda} \B p \B z exists iff \B z is the religion of \B p.
 
 \begin{code}
 Seljda : ∀ {a} → {A : Set a} → Prenu → A → Set (suc a)
