@@ -206,6 +206,6 @@ lijda-na-secular : ∀ {a l}
                  → (Secular sz → ⊥)
 lijda-na-secular f sz p L lj fsj fz s = s p _ _ lj f fsj srn
   where
-  srn = lijda-zukte f p L lj fsj sz fz
+  srn = lijda-zukte f p _ lj fsj sz fz
 \end{code}
 \end{document}
